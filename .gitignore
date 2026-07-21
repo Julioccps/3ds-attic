@@ -1,0 +1,13 @@
+build/
+.cache/
+
+build/*
+.cache/*
+
+*.elf
+*.o
+*.3dsx
+
+*.plist
+compile_commands.json
+
